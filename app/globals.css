@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4A6741;
+  --color-gold: #C5A059;
+  --color-forest: #0B160E;
+  --color-background-dark: #0D1B12;
+  --color-background-light: #F9F8F3;
+  --color-silk-white: #FDFCFB;
+  --color-dark-forest: #0B160E;
+
+  --font-display: "Manrope", sans-serif;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+@utility liyawel-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 30c0-15 15-15 15-30M30 30c0 15-15 15-15 30M30 30c15 0 15-15 30-15M30 30c-15 0-15 15-30 15' stroke='%23C5A059' stroke-width='0.5' fill='none' opacity='0.08'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
